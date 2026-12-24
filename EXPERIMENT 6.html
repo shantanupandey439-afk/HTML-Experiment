@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEasy Product Card</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        body {
+            background-color: #ffffff;
+            padding: 20px;
+        }
+        .page-container {
+            border: 1px solid #333333;
+            background-color: #f4f6f8;
+            padding: 15px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        header {
+            background-color: #222222;
+            color: #ffffff;
+            text-align: center;
+            padding: 15px 0;
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        .product-card {
+            background-color: #ffffff;
+            border: 1px solid #e0e0e0;
+            border-radius: 6px;
+            width: 300px;
+            margin: 0 auto 10px auto;
+            padding: 12px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+        }
+        .image-box {
+            background-color: #efefef;
+            height: 180px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 12px;
+            overflow: hidden;
+        }
+        .image-box img {
+            max-height: 100%;
+            max-width: 100%;
+            object-fit: contain;
+        }
+        .product-title {
+            font-size: 15px;
+            font-weight: bold;
+            color: #111111;
+            margin-bottom: 6px;
+        }
+        .product-desc {
+            font-size: 11px;
+            color: #666666;
+            line-height: 1.4;
+            margin-bottom: 10px;
+        }
+        .price-row {
+            margin-bottom: 12px;
+            font-size: 13px;
+        }
+        .current-price {
+            color: #1a7f37;
+            font-weight: bold;
+            margin-right: 6px;
+        }
+        .original-price {
+            color: #888888;
+            text-decoration: line-through;
+            font-size: 12px;
+        }
+        .add-btn {
+            display: block;
+            width: 100%;
+            background-color: #0066cc;
+            color: #ffffff;
+            border: none;
+            border-radius: 4px;
+            padding: 10px 0;
+            font-size: 13px;
+            cursor: pointer;
+            text-align: center;
+        }
+        .add-btn:hover {
+            background-color: #0052a3;
+        }
+    </style>
+</head>
+<body>
+    <div class="page-container">
+        <header>ShopEasy</header>
+        <div class="product-card">
+            <div class="image-box">                 
+                <img src="https://m.media-amazon.com/images/I/61LVSFJHYRL._AC_UL480_FMwebp_QL65_.jpg" alt="Classic Cotton T-Shirt">
+            </div>
+            <div class="product-title">Classic Cotton T-Shirt</div>
+            <p class="product-desc">Soft, breathable cotton. Regular fit. Available in multiple colors.</p>
+            <div class="price-row">
+                <span class="current-price">&#8377;799</span>
+                <span class="original-price">&#8377;1,199</span>
+            </div>
+            <button class="add-btn">Add to Cart</button>
+        </div>
+    </div>
+
+</body> 
+<p><b>CREATED BY:</b><br><i>Name: Shantanu Pandey <br> Admission Number: 2026B15310427 <br>Branch: CSE (AIML)<br>Section: AIML-5</i></p>
+</html>
