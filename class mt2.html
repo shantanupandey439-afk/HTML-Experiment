@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hotel Room Booking</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px 15px;
+    background: white;
+    font-family: Arial, sans-serif;
+    color: #222;
+}
+
+.container {
+    max-width: 850px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border: 2px solid #cbd5e1;
+    border-radius: 18px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+}
+
+h1 {
+    text-align: center;
+    color: #1565c0;
+    font-size: 34px;
+    margin: 0 0 8px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #64748b;
+    margin-bottom: 28px;
+}
+
+/* Two columns */
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    color: #1e40af;
+    margin-bottom: 8px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #aabed6;
+    border-radius: 8px;
+    background: #f5faff;
+    font-size: 15px;
+    color: #222;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #1976d2;
+    box-shadow: 0 0 0 3px #dbeafe;
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+textarea {
+    min-height: 85px;
+    resize: vertical;
+}
+
+.buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+button {
+    flex: 1;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+}
+
+.book {
+    background: #1976d2;
+}
+
+.reset {
+    background: #dc3545;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+.creator {
+    margin-top: 25px;
+    padding: 16px;
+    background: #eff6ff;
+    border-left: 5px solid #1976d2;
+    border-radius: 8px;
+    line-height: 1.7;
+}
+
+.creator strong {
+    color: #1565c0;
+}
+
+/* Single column on mobile */
+@media (max-width: 600px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .container {
+        padding: 18px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Hotel Room Booking</h1>
+    <p class="subtitle">Reserve your perfect stay</p>
+
+    <form>
+        <div class="form-grid">
+
+            <div>
+                <label for="name">Full Name</label>
+                <input id="name" type="text"
+                    placeholder="Enter your full name" required>
+            </div>
+
+            <div>
+                <label for="email">Email</label>
+                <input id="email" type="email"
+                    placeholder="Enter your email" required>
+            </div>
+
+            <div>
+                <label for="phone">Phone Number</label>
+                <input id="phone" type="tel"
+                    placeholder="Enter phone number" required>
+            </div>
+
+            <div>
+                <label for="guests">Number of Guests</label>
+                <input id="guests" type="number"
+                    min="1" value="1" required>
+            </div>
+
+            <div>
+                <label for="checkin">Check-in Date</label>
+                <input id="checkin" type="date" required>
+            </div>
+
+            <div>
+                <label for="checkout">Check-out Date</label>
+                <input id="checkout" type="date" required>
+            </div>
+
+            <div class="full-width">
+                <label for="room">Room Type</label>
+                <select id="room">
+                    <option>Single Room</option>
+                    <option>Double Room</option>
+                    <option>Deluxe Room</option>
+                    <option>Suite Room</option>
+                </select>
+            </div>
+
+            <div class="full-width">
+                <label for="requests">Special Requests</label>
+                <textarea id="requests"
+                    placeholder="Enter special requests"></textarea>
+            </div>
+
+        </div>
+
+        <div class="buttons">
+            <button type="submit" class="book">Book Now</button>
+            <button type="reset" class="reset">Reset</button>
+        </div>
+    </form>
+
+    <div class="creator">
+        <strong>CREATED BY:</strong><br>
+        Name: Shantanu Pandey<br>
+        Admission Number: 2026B15310427<br>
+        Branch: CSE (AIML)<br>
+        Section: AIML-5
+    </div>
+
+</div>
+
+</body>
+</html>

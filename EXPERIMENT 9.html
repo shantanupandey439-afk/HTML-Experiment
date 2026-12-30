@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Grid</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+            text-align: center;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            padding: 20px;
+        }
+
+        .product {
+            background: white;
+            padding: 15px;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+        }
+
+        .product img {
+            width: 100%;
+            height: 180px;
+            object-fit: contain;
+        }
+
+        @media (max-width: 768px) {
+            .grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Responsive Product Grid</h1>
+
+    <div class="grid">
+        <div class="product">
+            <img src="https://i.pinimg.com/736x/8b/04/29/8b042992b98a25dd4bc6794c9b166744.jpg" alt="Mobile">
+            <h2>Mobile</h2>
+            <p>Rs. 150000</p>
+        </div>
+
+        <div class="product">
+            <img src="https://pngimg.com/uploads/laptop/laptop_PNG5908.png" alt="Laptop">
+            <h2>Laptop</h2>
+            <p>Rs. 45000</p>
+        </div>
+
+        <div class="product">
+            <img src="https://i.pinimg.com/736x/03/46/2e/03462e3642f8aa33ae015e798b245ec0.jpg" alt="Watch">
+            <h2>Watch</h2>
+            <p>Rs. 20000</p>
+        </div>
+
+        <div class="product">
+            <img src="https://i.pinimg.com/736x/cb/d8/a4/cbd8a49679cd61edf79e6fce65c820b1.jpg" alt="Headphones">
+            <h2>Headphones</h2>
+            <p>Rs. 15000</p>
+        </div>
+
+        <div class="product">
+            <img src="https://i.pinimg.com/1200x/d5/e3/7d/d5e37d84e36d7ab38ad006212e0a68d9.jpg" alt="Mouse">
+            <h2>Mouse</h2>
+            <p>Rs. 500</p>
+        </div>
+
+        <div class="product">
+            <img src="https://i.pinimg.com/1200x/7e/0b/e0/7e0be0ca0b920c57e657354f15c3eeb9.jpg" alt="Keyboard">
+            <h2>Keyboard</h2>
+            <p>Rs. 1000</p>
+        </div>
+    </div>
+</body>
+<p><b>CREATED BY:</b><br><i>Name: Shantanu Pandey <br> Admission Number: 2026B15310427 <br>Branch: CSE (AIML)<br>Section: AIML-5</i></p>
+</html>
